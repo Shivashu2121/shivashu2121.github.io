@@ -1,0 +1,9 @@
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+# never publish archives or design sources
+*.zip
+*.aep
+*.mov

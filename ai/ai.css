@@ -1,0 +1,13 @@
+/* AI showcase — fully namespaced (ai-*). Safe to replace without touching the Industry side. */
+body.ai{background:#080c16;color:#fff;font-family:var(--inter)}
+.ai-nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:4px;padding:6px;border-radius:999px;background:rgba(255,255,255,.07);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14)}
+.ai-nav a{padding:9px 16px;border-radius:999px;text-decoration:none;font-size:14px;color:#fff}.ai-nav a:hover{background:rgba(255,255,255,.1)}
+.ai-hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 6vw 9vh;background:radial-gradient(60% 50% at 75% 25%,rgba(53,92,170,.55),transparent),radial-gradient(40% 30% at 20% 90%,rgba(200,169,94,.18),transparent)}
+.ai-hero h1{font:600 clamp(44px,8vw,128px)/.95 var(--sora);letter-spacing:-.04em;max-width:12ch}
+.ai-hero p{margin-top:24px;max-width:48ch;line-height:1.55;opacity:.7}
+.ai-slot{display:grid;place-items:center;text-align:center;padding:16px;font-size:13px;color:rgba(255,255,255,.55);border:1px dashed rgba(255,255,255,.22);border-radius:16px;background:rgba(255,255,255,.03);aspect-ratio:16/9}
+.ai-sec{padding:100px 6vw}
+.ai-sec h2{font:600 clamp(30px,4vw,54px)/1.05 var(--sora);letter-spacing:-.03em;margin-bottom:32px}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.ai-grid .ai-slot:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.ai-tools{display:flex;flex-wrap:wrap;gap:12px}.ai-tools span{padding:12px 20px;border-radius:99px;border:1px solid rgba(200,169,94,.5);color:var(--gold)}
+@media(max-width:800px){.ai-grid{grid-template-columns:1fr}.ai-grid .ai-slot:first-child{grid-column:auto;aspect-ratio:16/9}.ai-nav{top:auto;bottom:14px}}
